@@ -178,7 +178,7 @@ _**3.2.2.6 Functional Requirement 2.6**_
 
 **ID: FR6**
 
-**TITLE: Group Messaging  **
+**TITLE: Private Messaging  **
 
 **DESC: Users should be able to private message another member or the group they are group scheduling with related to scheduling events or sharing schedules. **
 
