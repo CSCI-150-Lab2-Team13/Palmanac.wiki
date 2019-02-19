@@ -150,13 +150,13 @@ _**3.2.2.4 Functional Requirement 2.4**_
 
 **ID: FR4** 
 
-**TITLE:**
+**TITLE: Group Scheduling **
 
-**DESC:**
+**DESC: The user should be able to schedule events and accept events with other users, resulting in a group schedule that will be generated after confirmation  **
 
-**RAT:**
+**RAT: In order to allow group scheduling between users**
 
-**DEP:**
+**DEP: N/A **
 
 ***
 
@@ -164,13 +164,13 @@ _**3.2.2.5 Functional Requirement 2.5**_
 
 **ID: FR5**
 
-**TITLE:**
+**TITLE: Edit Group Schedule**
 
-**DESC:**
+**DESC: Given that the user has a generated group schedule he should be able to submit a cancel or edit request that will have to be accepted by the other member(s) **
 
-**RAT:**
+**RAT: In order to edit group schedules **
 
-**DEP:**
+**DEP: FR4 **
 
 ***
 
@@ -178,11 +178,11 @@ _**3.2.2.6 Functional Requirement 2.6**_
 
 **ID: FR6**
 
-**TITLE: **
+**TITLE: Group Messaging  **
 
-**DESC:**
+**DESC: Users should be able to private message another member or the group they are group scheduling with related to scheduling events or sharing schedules. **
 
-**RAT:**
+**RAT:In order to allow message communication within the app **
 
 **DEP:**
 
