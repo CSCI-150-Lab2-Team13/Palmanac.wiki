@@ -308,22 +308,22 @@ _**3.2.3.2 Functional Requirement 3.2**_
 # **4. DIAGRAMS**📈
 ***
 Login Page:
-https://imgur.com/ac23nhc
+![](https://imgur.com/ac23nhc)
 
 Calendar Page:
-https://imgur.com/J5Ekrqr
+![](https://imgur.com/J5Ekrqr)
 
 Time Page:
-https://imgur.com/m9XiTMe
+![](https://imgur.com/m9XiTMe)
 
 Choose Event Type:
-https://imgur.com/cKIwAVj
+![](https://imgur.com/cKIwAVj)
 
 Event Screen (Hard Event):
-https://imgur.com/oGsWMET
+![](https://imgur.com/oGsWMET)
 
 Event Screen (Soft Event):
-https://imgur.com/vVZoFFg
+![](https://imgur.com/vVZoFFg)
 
 ***
 **Use Case Diagram**
