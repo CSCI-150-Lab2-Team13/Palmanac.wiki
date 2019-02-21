@@ -307,32 +307,25 @@ _**3.2.3.2 Functional Requirement 3.2**_
 
 # **4. DIAGRAMS**📈
 ***
-<br>
-<br>
+
 Login Page:
 ![login screen](https://user-images.githubusercontent.com/43051717/53158299-1d928500-3578-11e9-9e41-a30ae0ce2859.PNG)
-<br>
-<br>
+
 Calendar Page:
 ![calendar screen](https://user-images.githubusercontent.com/43051717/53158328-2edb9180-3578-11e9-8d41-0e6fc8c10810.PNG)
-<br>
-<br>
+
 Time Page:
 ![time screen](https://user-images.githubusercontent.com/43051717/53158368-43b82500-3578-11e9-9b4c-26823fc47fc0.PNG)
-<br>
-<br>
+
 Choose Event Type:
 ![choose event type](https://user-images.githubusercontent.com/43051717/53158343-3864f980-3578-11e9-8873-5382087df1ce.PNG)
-<br>
-<br>
+
 Event Screen (Hard Event):
 ![event screen hard event](https://user-images.githubusercontent.com/43051717/53158394-4c106000-3578-11e9-9ccb-75e0dc05ab2a.PNG)
-<br>
-<br>
+
 Event Screen (Soft Event):
 ![event screen soft event](https://user-images.githubusercontent.com/43051717/53158412-592d4f00-3578-11e9-902b-6ea3e981f00c.PNG)
-<br>
-<br>
+
 ***
 **Use Case Diagram**
 
