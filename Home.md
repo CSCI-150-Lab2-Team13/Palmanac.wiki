@@ -308,7 +308,7 @@ _**3.2.3.2 Functional Requirement 3.2**_
 # **4. DIAGRAMS**📈
 ***
 Login Page:
-![](https://imgur.com/ac23nhc)
+![](https://imgur.com/ac23nhc)![](https://imgur.com/ac23nhc)
 
 Calendar Page:
 ![](https://imgur.com/J5Ekrqr)
