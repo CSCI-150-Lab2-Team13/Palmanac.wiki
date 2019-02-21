@@ -1,4 +1,4 @@
-Welcome to the ScheduleApp wiki!
+Welcome to the Palmanac wiki!
 
 # **Directory**
 
@@ -25,10 +25,8 @@ Welcome to the ScheduleApp wiki!
 <a id="user-content-headers" class="anchor" href="#headers" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
 
 # **1. INTRODUCTION**🐱‍👓
--
--
--
--
+
+*   Palmanac is a dynamic calendar that goes above the average functionality with the inclusion of social media aspects, group coordination, and a clear concise UI that syncs across devices. We hope to make this above just a regular calendar with the help of several social features that will boost engagement and overall quality of life when it comes to managing your time and agenda. 
 
 
 
@@ -36,18 +34,16 @@ Welcome to the ScheduleApp wiki!
 ***
 
 # 1.1) _**Purpose**_
-- 
+
+*   The purpose of Palmanac is to breathe new life into your boring day to day calendar with a fun uncluttered UI that is easy on the eyes and a multitude of features to keep you and all of your pals engaged. 
 
 # 1.2) What is it?
 
--
--
+*  The Palmanac is an interactive calendar that is a hybrid between attentive scheduling and fun social/personal interests for the user.
 
 # 1.3) _**Overview**_
 
--
--
-
+* We are a five man team so therefore we can tackle a good number of features as well as synchronization through various devices, which is why Palmanac will be available on your phone as well as web platform, so you can schedule and interact no matter where you're at.
 
 
 <a id="user-content-Inter" class="anchor" href="#Inter" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
@@ -311,22 +307,35 @@ _**3.2.3.2 Functional Requirement 3.2**_
 Login Page:
 ![login screen](https://user-images.githubusercontent.com/43051717/53158299-1d928500-3578-11e9-9e41-a30ae0ce2859.PNG)
 
+***
+
 Calendar Page:
 ![calendar screen](https://user-images.githubusercontent.com/43051717/53158328-2edb9180-3578-11e9-8d41-0e6fc8c10810.PNG)
+
+***
 
 Time Page:
 ![time screen](https://user-images.githubusercontent.com/43051717/53158368-43b82500-3578-11e9-9b4c-26823fc47fc0.PNG)
 
+***
+
 Choose Event Type:
 ![choose event type](https://user-images.githubusercontent.com/43051717/53158343-3864f980-3578-11e9-8873-5382087df1ce.PNG)
+
+***
 
 Event Screen (Hard Event):
 ![event screen hard event](https://user-images.githubusercontent.com/43051717/53158394-4c106000-3578-11e9-9ccb-75e0dc05ab2a.PNG)
 
+***
+
 Event Screen (Soft Event):
 ![event screen soft event](https://user-images.githubusercontent.com/43051717/53158412-592d4f00-3578-11e9-902b-6ea3e981f00c.PNG)
 
+
 ***
+
+
 **Use Case Diagram**
 
 -
