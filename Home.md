@@ -308,22 +308,22 @@ _**3.2.3.2 Functional Requirement 3.2**_
 # **4. DIAGRAMS**📈
 ***
 Login Page:
-![](https://imgur.com/ac23nhc)![](https://imgur.com/ac23nhc)
+![login screen](https://user-images.githubusercontent.com/43051717/53158299-1d928500-3578-11e9-9e41-a30ae0ce2859.PNG)
 
 Calendar Page:
-![](https://imgur.com/J5Ekrqr)
+![calendar screen](https://user-images.githubusercontent.com/43051717/53158328-2edb9180-3578-11e9-8d41-0e6fc8c10810.PNG)
 
 Time Page:
-![](https://imgur.com/m9XiTMe)
+![time screen](https://user-images.githubusercontent.com/43051717/53158368-43b82500-3578-11e9-9b4c-26823fc47fc0.PNG)
 
 Choose Event Type:
-![](https://imgur.com/cKIwAVj)
+![choose event type](https://user-images.githubusercontent.com/43051717/53158343-3864f980-3578-11e9-8873-5382087df1ce.PNG)
 
 Event Screen (Hard Event):
-![](https://imgur.com/oGsWMET)
+![event screen hard event](https://user-images.githubusercontent.com/43051717/53158394-4c106000-3578-11e9-9ccb-75e0dc05ab2a.PNG)
 
 Event Screen (Soft Event):
-![](https://imgur.com/vVZoFFg)
+![event screen soft event](https://user-images.githubusercontent.com/43051717/53158412-592d4f00-3578-11e9-902b-6ea3e981f00c.PNG)
 
 ***
 **Use Case Diagram**
