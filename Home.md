@@ -6,9 +6,6 @@ Welcome to the Palmanac wiki!
 <a href="#headers">Introduction</a>
 <br>
 
-<a href="#Inter">Interface requirements</a>
-<br>
-
 <a href="#FRQ">Functional Requirements</a>
 <br>
 
@@ -47,15 +44,6 @@ Welcome to the Palmanac wiki!
 
 
 <a id="user-content-Inter" class="anchor" href="#Inter" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"></path></svg></a>
-
-# **2. INTERFACE REQUIREMENTS**💻
-
-
-# 2.1) _**Interface Features**_
--
--
--
--
 
 
 ***
