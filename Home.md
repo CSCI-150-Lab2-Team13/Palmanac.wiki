@@ -244,9 +244,9 @@ _**3.2.3.1 Functional Requirement 3.1**_
 
 ***
 
-_**3.2.3.1 Functional Requirement 3.1**_
+_**3.2.3.2 Functional Requirement 3.2**_
 
-**ID: FR10** 
+**ID: FR11** 
 
 **TITLE:** Group Messaging
 
