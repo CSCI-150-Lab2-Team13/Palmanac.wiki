@@ -179,12 +179,24 @@ _**3.2.2.7 Functional Requirement 2.7**_
 
 **DESC:** Users should be able to add to their list of events by typing in an event sentence which can be parsed and interpreted using Natural Language Processing techniques and turned into an event
 
-**RAT:** In order to
-
-**DEP:** F4
+**RAT:** 
+**DEP:** 
 
 ***
 
+_**3.2.2.7 Functional Requirement 2.8**_
+
+**ID: FR7** 
+
+**TITLE:** Add Event by Camera (app only)
+
+**DESC:** Users should be able to add to their list of events by taking a picture of a poster/event flyer. This will then be interpreted and added to an event template 
+
+**RAT:** 
+
+**DEP:** 
+
+***
 
 
 
