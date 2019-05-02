@@ -173,11 +173,11 @@ _**3.2.2.6 Functional Requirement 2.6**_
 
 _**3.2.2.7 Functional Requirement 2.7**_
 
-**ID: FR7** 
+**ID: FR6** 
 
 **TITLE:** Add Quick Events
 
-**DESC:** Users should be able to add to their list of events but in a short hand manner that allows to quickly add an event including only the necessary details.
+**DESC:** Users should be able to add to their list of events by typing in an event sentence which can be parsed and interpreted using Natural Language Processing techniques and turned into an event
 
 **RAT:** In order to
 
