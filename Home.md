@@ -288,7 +288,7 @@ Event Screen (Soft Event):
 
 **Use Case Diagram**
 
--
+-![Palmanac UCD](https://user-images.githubusercontent.com/43051717/57109077-66d62200-6ce9-11e9-9404-d8a818672945.png)
 -
 -
 -
