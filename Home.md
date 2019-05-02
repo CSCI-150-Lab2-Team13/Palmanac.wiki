@@ -170,17 +170,18 @@ _**3.2.2.6 Functional Requirement 2.6**_
 
 ***
 
+
 _**3.2.2.7 Functional Requirement 2.7**_
 
-**ID: FR6** 
+**ID: FR7** 
 
-**TITLE: **
+**TITLE:** Add Quick Events
 
-**DESC:**
+**DESC:** Users should be able to add to their list of events but in a short hand manner that allows to quickly add an event including only the necessary details.
 
-**RAT:**
+**RAT:** In order to
 
-**DEP:**
+**DEP:** F4
 
 ***
 
