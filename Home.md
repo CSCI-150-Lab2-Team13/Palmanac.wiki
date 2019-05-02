@@ -76,7 +76,7 @@ _**3.2.1.1 Functional requirement 1.1 **_
 
 **TITLE: User Registration**
 
-**DESC: User should have the ability to register for an account using an established email or any of the possible registration methods that include having a Google account, twitter, or phone number **
+**DESC: User should have the ability to register for an account using an established email**
 
 **RAT:In order for the user to register for a ScheduleApp account**
 
