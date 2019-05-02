@@ -184,7 +184,7 @@ _**3.2.2.7 Functional Requirement 2.7**_
 
 ***
 
-_**3.2.2.7 Functional Requirement 2.8**_
+_**3.2.2.8 Functional Requirement 2.8**_
 
 **ID: FR7** 
 
@@ -197,6 +197,66 @@ _**3.2.2.7 Functional Requirement 2.8**_
 **DEP:** 
 
 ***
+
+***
+
+_**3.2.2.9 Functional Requirement 2.9**_
+
+**ID: FR8** 
+
+**TITLE:** Search
+
+**DESC:** Users should able to search for users to follow and then be able to follow them
+
+**RAT:** 
+
+**DEP:** 
+
+***
+
+_**3.2.3.0 Functional Requirement 3.0**_
+
+**ID: FR9** 
+
+**TITLE:** View Social Events
+
+**DESC:** Users should be able to see events created by users that they follow and that don't conflict with the schedule that they currently have.
+
+**RAT:** 
+
+**DEP:** 
+
+***
+
+_**3.2.3.1 Functional Requirement 3.1**_
+
+**ID: FR10** 
+
+**TITLE:** Group Scheduling
+
+**DESC:** Users should be able to create groups and share events between group members
+
+**RAT:** 
+
+**DEP:** 
+
+***
+
+***
+
+_**3.2.3.1 Functional Requirement 3.1**_
+
+**ID: FR10** 
+
+**TITLE:** Group Messaging
+
+**DESC:** Users should be able to create group chats and send messages between all group members
+**RAT:** 
+
+**DEP:** 
+
+***
+
 
 
 
